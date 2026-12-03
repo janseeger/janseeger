@@ -21,7 +21,7 @@ Here are some ideas to get you started:
 
 <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=janseeger" alt="Language Stats" width="45%"/>
 
-Not much to see here, I have moved most of my projects to https://git.alphadev.net.
+Not much to see here, I have moved most of my projects to [https://git.alphadev.net/jan](https://git.alphadev.net/jan?tab=activity).
 
 ## My Tech Stack
 ![Kotlin](https://img.shields.io/badge/-kotlin-gray?logo=Kotlin&link=https%3A%2F%2Fkotlinlang.org)
