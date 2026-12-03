@@ -24,7 +24,7 @@ Here are some ideas to get you started:
 Not much to see here, I have moved most of my projects to [https://git.alphadev.net/jan](https://git.alphadev.net/jan?tab=activity).
 
 ## My Tech Stack
-![Kotlin](https://img.shields.io/badge/-kotlin-gray?logo=Kotlin&link=https%3A%2F%2Fkotlinlang.org)
+![Kotlin](https://img.shields.io/badge/-Kotlin-gray?logo=Kotlin&link=https%3A%2F%2Fkotlinlang.org)
 ![Android](https://img.shields.io/badge/-Android-gray?logo=Android&link=https%3A%2F%2Fandroid.com%2F)
 ![Compose](https://img.shields.io/badge/-Compose-gray?logo=Jetpack%20Compose&link=https%3A%2F%2Fdeveloper.android.com%2Fcompose)
 ![Ktor](https://img.shields.io/badge/-Ktor-gray?logo=Ktor&link=https%3A%2F%2Fktor.io)
